@@ -1,2 +1,2 @@
 # Proyecto-gestion-deportiva
-No es pa sonsos
+NASHE NASHE NASHE
